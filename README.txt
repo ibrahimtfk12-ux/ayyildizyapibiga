@@ -1,10 +1,8 @@
-AYYILDIZ YAPI CAM BALKON - Web sitesi taslak dosyaları
+AYYILDIZ YAPI CAM BALKON - Web sitesi dosyalari
 
-Dosyalar:
-- index.html
-- styles.css
+Yayinlanan siteyi guncellemek icin bu paketteki index.html, styles.css ve images klasorundeki tum dosyalari GitHub deposunun ana dizinine yukleyin.
 
-Not:
-Projeler bölümündeki kutular gerçek iş fotoğraflarıyla değiştirilmelidir.
-Site yayınlanmadan önce alan adı (ör. size uygun bir .com.tr) ve hosting alınmalıdır.
-Google İşletme Profili'ne yayınlanan gerçek site adresi eklenmelidir.
+Not: images/kis-bahcesi-ornek-tasarim.jpg dosyasi gercek tamamlanmis is fotografi degil, ornek tasarim gorselidir. Sitede bu sekilde etiketlenmistir.
+
+Iletisim telefonlari: 0541 933 89 99 ve 0539 848 80 70
+Alan adi: ayyildizyapibiga.com.tr
